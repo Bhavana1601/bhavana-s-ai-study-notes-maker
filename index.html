@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bhavana's AI Study Notes Maker</title>
+<style>
+body{font-family:Arial;background:#ffe6f0;text-align:center;padding:20px}
+h1{color:#d63384}
+input{width:90%;padding:12px;margin:10px;border-radius:10px;border:1px solid pink}
+button{background:#d63384;color:white;padding:12px 20px;border:none;border-radius:10px;font-size:16px}
+#output{background:white;padding:20px;margin-top:20px;border-radius:15px;text-align:left}
+</style>
+</head>
+<body>
+<h1>✨ Bhavana's AI Study Notes Maker ✨</h1>
+<p>Type pannu dii, notes ready!</p>
+<input id="topic" placeholder="Topic type pannu... ex: Photosynthesis">
+<br><button onclick="makeNotes()">Make Notes 💖</button>
+<div id="output">Un notes inga varum...</div>
+<script>
+function makeNotes(){
+let t=document.getElementById('topic').value;
+if(!t){alert('Topic type pannu dii!');return;}
+document.getElementById('output').innerHTML='<h2>📚 '+t+'</h2><p><b>1. What is '+t+'?</b><br>'+t+' pathi basic definition.</p><p><b>2. Key Points</b><br>• Important definition<br>• Examples<br>• Diagram</p><p><b>3. Exam ku Important</b><br>• 2-mark & 5-mark questions</p><p><b>4. Easy Trick</b><br>Story mathiri nyabagam vechuko!</p>';
+}
+</script>
+</body>
+</html>
